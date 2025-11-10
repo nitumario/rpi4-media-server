@@ -1,0 +1,45 @@
+Here's your **media server cheat sheet** again:
+
+## **Media Server Services - Quick Access**
+
+### **Media Playback:**
+- 🎬 **Jellyfin** (Watch movies/TV): http://192.168.0.165:8096
+
+### **Download Management:**
+- 📥 **qBittorrent** (Torrent client): http://192.168.0.165:8080
+
+### **Content Automation:**
+- 📺 **Sonarr** (TV Shows): http://192.168.0.165:8989
+- 🎥 **Radarr** (Movies): http://192.168.0.165:7878
+- 💬 **Bazarr** (Subtitles): http://192.168.0.165:6767
+
+### **Indexer Management:**
+- 🔍 **Prowlarr** (Indexer manager): http://192.168.0.165:9696
+- 🔎 **Jackett** (Torrent indexers): http://192.168.0.165:9117
+- 🔓 **FlareSolverr** (Cloudflare bypass): http://192.168.0.165:8191
+
+---
+
+## **Quick Reference Table:**
+
+| Service | Port | URL | Purpose |
+|---------|------|-----|---------|
+| Jellyfin | 8096 | http://192.168.0.165:8096 | Stream your media |
+| qBittorrent | 8080 | http://192.168.0.165:8080 | Download torrents |
+| Sonarr | 8989 | http://192.168.0.165:8989 | Manage TV shows |
+| Radarr | 7878 | http://192.168.0.165:7878 | Manage movies |
+| Bazarr | 6767 | http://192.168.0.165:6767 | Download subtitles |
+| Prowlarr | 9696 | http://192.168.0.165:9696 | Manage search indexers |
+| Jackett | 9117 | http://192.168.0.165:9117 | Torrent indexers |
+| FlareSolverr | 8191 | http://192.168.0.165:8191 | Cloudflare bypass |
+
+---
+
+**Default workflow:**
+1. Add a show in **Sonarr** or movie in **Radarr**
+2. They search via **Prowlarr/Jackett** (with **FlareSolverr** for Cloudflare sites)
+3. Download via **qBittorrent**
+4. **Bazarr** adds Romanian subtitles
+5. Watch on **Jellyfin**
+
+Enjoy! 🎉
